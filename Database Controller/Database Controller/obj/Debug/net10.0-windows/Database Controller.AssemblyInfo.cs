@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Database Controller")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ac28e2bc3250b50451e81e70ba73c63215b5c1a4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fae59cf3c73cc0c14aeb7b3b74e5b2497cf9f0bc")]
 [assembly: System.Reflection.AssemblyProductAttribute("Database Controller")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Database Controller")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

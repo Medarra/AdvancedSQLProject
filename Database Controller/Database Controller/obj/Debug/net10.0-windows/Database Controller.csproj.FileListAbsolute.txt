@@ -1,0 +1,8 @@
+C:\Users\olive\SET\SQL\AdvancedSQLProject\Database Controller\Database Controller\obj\Debug\net10.0-windows\Database Controller.csproj.AssemblyReference.cache
+C:\Users\olive\SET\SQL\AdvancedSQLProject\Database Controller\Database Controller\obj\Debug\net10.0-windows\Database_Controller.Form1.resources
+C:\Users\olive\SET\SQL\AdvancedSQLProject\Database Controller\Database Controller\obj\Debug\net10.0-windows\Database Controller.csproj.GenerateResource.cache
+C:\Users\olive\SET\SQL\AdvancedSQLProject\Database Controller\Database Controller\obj\Debug\net10.0-windows\Database Controller.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\olive\SET\SQL\AdvancedSQLProject\Database Controller\Database Controller\obj\Debug\net10.0-windows\Database Controller.AssemblyInfoInputs.cache
+C:\Users\olive\SET\SQL\AdvancedSQLProject\Database Controller\Database Controller\obj\Debug\net10.0-windows\Database Controller.AssemblyInfo.cs
+C:\Users\olive\SET\SQL\AdvancedSQLProject\Database Controller\Database Controller\obj\Debug\net10.0-windows\Database Controller.csproj.CoreCompileInputs.cache
+C:\Users\olive\SET\SQL\AdvancedSQLProject\Database Controller\Database Controller\obj\Debug\net10.0-windows\Database Controller.sourcelink.json

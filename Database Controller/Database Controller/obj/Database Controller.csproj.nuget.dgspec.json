@@ -1,25 +1,31 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\olive\\SET\\Advanced SQL\\AdvancedSQLProject\\Database Controller\\Database Controller\\Database Controller.csproj": {}
+    "C:\\Users\\olive\\SET\\SQL\\AdvancedSQLProject\\Database Controller\\Database Controller\\Database Controller.csproj": {}
   },
   "projects": {
-    "C:\\Users\\olive\\SET\\Advanced SQL\\AdvancedSQLProject\\Database Controller\\Database Controller\\Database Controller.csproj": {
+    "C:\\Users\\olive\\SET\\SQL\\AdvancedSQLProject\\Database Controller\\Database Controller\\Database Controller.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\olive\\SET\\Advanced SQL\\AdvancedSQLProject\\Database Controller\\Database Controller\\Database Controller.csproj",
+        "projectUniqueName": "C:\\Users\\olive\\SET\\SQL\\AdvancedSQLProject\\Database Controller\\Database Controller\\Database Controller.csproj",
         "projectName": "Database Controller",
-        "projectPath": "C:\\Users\\olive\\SET\\Advanced SQL\\AdvancedSQLProject\\Database Controller\\Database Controller\\Database Controller.csproj",
+        "projectPath": "C:\\Users\\olive\\SET\\SQL\\AdvancedSQLProject\\Database Controller\\Database Controller\\Database Controller.csproj",
         "packagesPath": "C:\\Users\\olive\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\olive\\SET\\Advanced SQL\\AdvancedSQLProject\\Database Controller\\Database Controller\\obj\\",
+        "outputPath": "C:\\Users\\olive\\SET\\SQL\\AdvancedSQLProject\\Database Controller\\Database Controller\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\olive\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\olive\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net10.0-windows"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -45,6 +51,12 @@
         "net10.0-windows": {
           "framework": "net10.0-windows7.0",
           "targetAlias": "net10.0-windows",
+          "dependencies": {
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[5.2.2, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
