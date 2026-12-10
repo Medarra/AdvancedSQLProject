@@ -6,6 +6,7 @@
 USE EquipmentCentreDB;
 GO
 
+SELECT * FROM Loans;
 -- ============================================
 -- Equipment Types
 -- ============================================
